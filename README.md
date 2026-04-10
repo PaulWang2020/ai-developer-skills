@@ -125,9 +125,7 @@ ai-developer-skills/
 
 如果这个项目对您有帮助，请考虑赞助支持：
 
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsors-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/PaulWang2020)
-[![ko-fi](https://img.shields.io/badge/Ko--fi-ea4aaa?style=for-the-badge&logo=ko-fi)](https://ko-fi.com/your-username)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=buy-me-a-coffee)](https://www.buymeacoffee.com/your-username)
+[![爱发电](https://img.shields.io/badge/爱发电-赞助作者-ea4aaa?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI0NSIgZmlsbD0iI2VhNWFhYSIvPjx0ZXh0IHg9IjUwIiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC1mYW1pbHk9IkFyaWFsIj5hPC90ZXh0Pjwvc3ZnPg==)](https://ifdian.net/a/paes2026)
 
 ---
 
